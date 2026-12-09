@@ -6,7 +6,7 @@
 <h1 align="center">Hi 👋, I'm Piyush Padia</h1>
 
 <h3 align="center">
-Software Developer | Cross-Platform Mobile App Development | Full-Stack Development | Salesforce | AWS Cloud & Generative AI
+Software Developer | Cross-Platform Mobile App Developer | Salesforce Developer | Full-Stack Developer | AWS Cloud & Generative AI
 </h3>
 
 <p align="center">
