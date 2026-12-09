@@ -217,15 +217,17 @@ Building scalable applications, intelligent solutions and seamless digital exper
 
 ![Salesforce Platform Developer](https://img.shields.io/badge/Salesforce_Certified-Platform_Developer-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
+
 ### 🤖 Anthropic — 4× Claude Certified
 
-![Claude 101](https://img.shields.io/badge/Anthropic-Claude_101-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Certified Associate](https://img.shields.io/badge/Claude_Certified-Associate-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-![Claude Code in Action](https://img.shields.io/badge/Anthropic-Claude_Code_in_Action-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified-Architect-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-![Building with Claude API](https://img.shields.io/badge/Anthropic-Building_with_the_Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Certified Developer](https://img.shields.io/badge/Claude_Certified-Developer-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-![Introduction to MCP](https://img.shields.io/badge/Anthropic-Introduction_to_Model_Context_Protocol-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Claude Certified Architect Professional](https://img.shields.io/badge/Claude_Certified-Architect_Professional-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
 
 ### 💻 Full-Stack Development
 
