@@ -1,8 +1,11 @@
 
 <p align="center">
-  <img width="100%" src="https://user-images.githubusercontent.com/63905637/145709095-4f7e73cb-e52e-44fa-99a5-58a96ac4ff0c.gif" alt="MasterHead"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1e3a8a,100:0891b2&height=220&section=header&text=Piyush%20Padia&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Code%20%7C%20Build%20%7C%20Innovate&descAlignY=65"/>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=900&height=60&lines=Generative+AI+%26+LLM+Development;AWS+Cloud+%26+AI+Services;Salesforce+%26+Agentforce+Development;Cross-Platform+Mobile+App+Development;Full-Stack+Web+Application+Development" alt="Animated Skills"/>
+</p>
 <h1 align="center">Hi 👋, I'm Piyush Padia</h1>
 
 <h3 align="center">
